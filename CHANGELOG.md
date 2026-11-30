@@ -11,8 +11,9 @@ See [keep a changelog] for information about writing changes to this log.
 ## [1.2.10] - 2026-11-30
 
 * Updated Drupal core to 11.4.14 (security update).
-* Updated the packages that had security advisories: symfony/* 7.4.22 to 7.4.25,
-  twig/twig 3.31.1, drupal/externalauth 2.0.15, drupal/key_auth 2.2.4 and drupal/paragraphs 1.23.0.
+* Updated the symfony/* and twig/* packages that drupal/core-recommended 11.4.14 requires.
+* Updated the packages that had security advisories: drupal/externalauth 2.0.15, drupal/key_auth 2.2.4
+  and drupal/paragraphs 1.23.0.
 * Updated the itkdev-docker templates. nginx blocks the Drupal maintenance scripts and sends only
   valid CSS and JS aggregate names to PHP.
 
