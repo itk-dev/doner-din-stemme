@@ -8,6 +8,15 @@ See [keep a changelog] for information about writing changes to this log.
 
 ## [Unreleased]
 
+## [1.2.10] - 2026-11-30
+
+* Updated Drupal core to 11.4.14 (security update).
+* Updated the `symfony/*` and `twig/*` packages that have security advisories.
+* Updated the packages that had security advisories: drupal/externalauth 2.0.15, drupal/key_auth 2.2.4
+  and drupal/paragraphs 1.23.0.
+* Updated the itkdev-docker templates. nginx blocks the Drupal maintenance scripts and sends only
+  valid CSS and JS aggregate names to PHP.
+
 ## [1.2.9] - 2026-11-18
 
 * [PR-73](https://github.com/itk-dev/doner-din-stemme/pull/73)
@@ -167,7 +176,8 @@ See [keep a changelog] for information about writing changes to this log.
   Mobile optimization.
 * Initial project.
 
-[Unreleased]: https://github.com/itk-dev/doner-din-stemme/compare/1.2.9...HEAD
+[Unreleased]: https://github.com/itk-dev/doner-din-stemme/compare/1.2.10...HEAD
+[1.2.10]: https://github.com/itk-dev/doner-din-stemme/compare/1.2.9...1.2.10
 [1.2.9]: https://github.com/itk-dev/doner-din-stemme/compare/1.2.8...1.2.9
 [1.2.8]: https://github.com/itk-dev/doner-din-stemme/compare/1.2.7...1.2.8
 [1.2.7]: https://github.com/itk-dev/doner-din-stemme/compare/1.2.6...1.2.7
